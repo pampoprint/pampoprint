@@ -28,9 +28,15 @@ PLN:
     unit_amount: 12649
   - id: price_1UXIh4Fh1LRw8Qtv5skul8ft
     unit_amount: 12699
+  - id: price_1UeN0XFh1LRw8QtvNucjZzmX
+    unit_amount: 12749
+    inactive_after: '2026-12-06T11:38:03.008Z'
   - id: price_1UfrM7Fh1LRw8QtvYRXBtBDE
     unit_amount: 12849
 UAH:
+  - id: price_1Uiw1aFh1LRw8QtvBaU9b1vb
+    unit_amount: 141099
+    inactive_after: '2026-12-06T11:38:03.233Z'
   - id: price_1UiisdFh1LRw8QtvuJRcrtfL
     unit_amount: 141199
     inactive_after: '2026-12-05T12:55:42.746Z'
@@ -40,7 +46,6 @@ UAH:
     unit_amount: 141549
   - id: price_1UiGo2Fh1LRw8QtvJrlfPAfY
     unit_amount: 141599
-    inactive_after: '2026-12-04T22:53:35.193Z'
   - id: price_1UfrM7Fh1LRw8QtvciaTfT6e
     unit_amount: 142049
   - id: price_1Udq0yFh1LRw8QtvZmU3yqnp
@@ -108,11 +113,12 @@ CZK:
     unit_amount: 69849
   - id: price_1Ub21RFh1LRw8Qtv3Dqn1sgb
     unit_amount: 69949
+  - id: price_1UaDW3Fh1LRw8QtvSJWDP0ZV
+    unit_amount: 69999
+    inactive_after: '2026-12-06T11:38:03.457Z'
   - id: price_1UX8UxFh1LRw8QtvntSDI0bl
     unit_amount: 70049
     inactive_after: '2026-12-05T12:55:43.030Z'
-  - id: price_1UXIh5Fh1LRw8QtvJmB2q6V2
-    unit_amount: 70149
   - id: price_1UcX2wFh1LRw8QtvRWicSQVS
     unit_amount: 70199
   - id: price_1UcsexFh1LRw8QtvBpKv7UmG
@@ -162,10 +168,12 @@ HUF:
     unit_amount: 1059649
   - id: price_1UiGo3Fh1LRw8QtvRIYzIZCt
     unit_amount: 1059799
-    inactive_after: '2026-12-04T22:53:35.851Z'
   - id: price_1UiiseFh1LRw8QtvRQTlCUOD
     unit_amount: 1061549
     inactive_after: '2026-12-05T12:55:43.461Z'
+  - id: price_1UhoIYFh1LRw8Qtv5heB8ZZH
+    unit_amount: 1062349
+    inactive_after: '2026-12-06T11:38:03.668Z'
   - id: price_1Udq0yFh1LRw8QtvBrErOQUl
     unit_amount: 1064149
   - id: price_1UfrM8Fh1LRw8QtvljnQzIyg
@@ -196,6 +204,9 @@ NOK:
   - id: price_1TiiSuFh1LRw8QtvlnCgwBPh
     unit_amount: 30649
     inactive_after: '2026-12-05T12:55:43.750Z'
+  - id: price_1Uiw1bFh1LRw8QtvtCBsPTTZ
+    unit_amount: 30699
+    inactive_after: '2026-12-06T11:38:03.906Z'
   - id: price_1TkMPrFh1LRw8Qtv2vj76xln
     unit_amount: 30749
   - id: price_1UhoIYFh1LRw8Qtv8LUHUAFU
@@ -241,7 +252,9 @@ SEK:
     unit_amount: 32099
   - id: price_1UfrM8Fh1LRw8QtvEjzC4gMl
     unit_amount: 32199
-    inactive_after: '2026-12-04T22:53:36.066Z'
+  - id: price_1UhoIYFh1LRw8Qtvd6A5UDR0
+    unit_amount: 32249
+    inactive_after: '2026-12-06T11:38:04.114Z'
 CAD:
   - id: price_1ThSuSFh1LRw8QtvAnxGDplA
     unit_amount: 4499
@@ -256,9 +269,9 @@ AUD:
     unit_amount: 4599
   - id: price_1TviOgFh1LRw8QtvmNyF0Zgy
     unit_amount: 4649
-  - id: price_1UdExAFh1LRw8QtvosYPWcje
-    unit_amount: 4749
-    inactive_after: '2026-12-05T12:55:42.515Z'
+  - id: price_1UcX2wFh1LRw8QtvolHzrFAn
+    unit_amount: 4699
+    inactive_after: '2026-12-06T11:38:02.591Z'
 EUR:
   - id: price_1TkMPnFh1LRw8QtvqtmeSaTo
     unit_amount: 2749
@@ -277,7 +290,6 @@ DKK:
     unit_amount: 21099
   - id: price_1UVyz3Fh1LRw8QtvBkkKzZpg
     unit_amount: 21449
-    inactive_after: '2026-12-04T22:53:35.631Z'
   - id: price_1UX8UxFh1LRw8QtvHkvwxrrC
     unit_amount: 21549
     inactive_after: '2026-12-05T12:55:43.251Z'
@@ -299,3 +311,6 @@ NZD:
     unit_amount: 5549
   - id: price_1UVyz3Fh1LRw8QtvCtNCOOlo
     unit_amount: 5699
+  - id: price_1UX8UxFh1LRw8QtvT4e0CQJz
+    unit_amount: 5749
+    inactive_after: '2026-12-06T11:38:02.800Z'
