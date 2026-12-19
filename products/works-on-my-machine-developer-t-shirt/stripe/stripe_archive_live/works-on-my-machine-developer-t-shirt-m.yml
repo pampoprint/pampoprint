@@ -1,7 +1,6 @@
 USD:
   - id: price_1UeN3pFh1LRw8QtvJyYmQkOU
     unit_amount: 3249
-    inactive_after: '2026-12-18T02:03:20.395Z'
   - id: price_1UcsjeFh1LRw8QtvLWDJZfJr
     unit_amount: 3299
   - id: price_1TbmEjFh1LRw8QtvHpZzdcwO
@@ -56,8 +55,10 @@ PLN:
     inactive_after: '2026-12-19T21:23:44.815Z'
   - id: price_1UhoNLFh1LRw8Qtv3zDIBEgA
     unit_amount: 13399
-    inactive_after: '2026-12-18T02:03:20.847Z'
 UAH:
+  - id: price_1Uo8cvFh1LRw8Qtv9No6cNJ5
+    unit_amount: 144649
+    inactive_after: '2026-12-20T15:44:00.639Z'
   - id: price_1UnU2PFh1LRw8QtvHBXVbFY1
     unit_amount: 144849
     inactive_after: '2026-12-19T21:23:45.136Z'
@@ -69,7 +70,6 @@ UAH:
     unit_amount: 146249
   - id: price_1UlzhBFh1LRw8QtvDXG7T4ps
     unit_amount: 146849
-    inactive_after: '2026-12-18T02:03:21.068Z'
   - id: price_1Uiw4uFh1LRw8Qtvv5IsE9Kw
     unit_amount: 146949
   - id: price_1UiivhFh1LRw8QtvCRZfe505
@@ -151,6 +151,9 @@ CZK:
     unit_amount: 72899
   - id: price_1UX8YwFh1LRw8QtvwmrIVWrO
     unit_amount: 72949
+  - id: price_1UXIjyFh1LRw8QtvlUIeoa0F
+    unit_amount: 73049
+    inactive_after: '2026-12-20T15:44:00.955Z'
   - id: price_1UcX7eFh1LRw8QtvyZPupdUz
     unit_amount: 73099
   - id: price_1UcsjfFh1LRw8QtvCjw2ZDZE
@@ -160,7 +163,6 @@ CZK:
     unit_amount: 73249
   - id: price_1UlzhBFh1LRw8QtvL7raq9WG
     unit_amount: 73299
-    inactive_after: '2026-12-18T02:03:21.279Z'
   - id: price_1UlasPFh1LRw8QtvZ0pSX7Rr
     unit_amount: 73399
 HUF:
@@ -188,6 +190,9 @@ HUF:
     unit_amount: 1064099
   - id: price_1UaDb1Fh1LRw8QtvaW9mdikw
     unit_amount: 1085749
+  - id: price_1Uo8cwFh1LRw8Qtvzd602vfw
+    unit_amount: 1090549
+    inactive_after: '2026-12-20T15:44:01.593Z'
   - id: price_1Ub25iFh1LRw8Qtv9OdiBurY
     unit_amount: 1090899
   - id: price_1UcsjfFh1LRw8QtvTWXOqlge
@@ -209,7 +214,6 @@ HUF:
     unit_amount: 1097099
   - id: price_1UlzhBFh1LRw8Qtv2NqvQJrV
     unit_amount: 1102449
-    inactive_after: '2026-12-18T02:03:21.713Z'
   - id: price_1Ukk78Fh1LRw8QtvqCbXggtz
     unit_amount: 1103149
   - id: price_1UlasPFh1LRw8QtvgAuQ0XT0
@@ -257,15 +261,15 @@ NOK:
     unit_amount: 31799
   - id: price_1TjMW3Fh1LRw8Qtv91IbctWc
     unit_amount: 31849
-  - id: price_1TiidZFh1LRw8QtvTQ3RlwTL
-    unit_amount: 31949
   - id: price_1UeN3qFh1LRw8Qtva6NnDoJB
     unit_amount: 31999
+  - id: price_1TkMYbFh1LRw8Qtvh9p2Z6YJ
+    unit_amount: 32049
+    inactive_after: '2026-12-20T15:44:01.923Z'
   - id: price_1Ukk78Fh1LRw8Qtvdr1nvkF8
     unit_amount: 32099
   - id: price_1TyFkBFh1LRw8Qtv80TYc4wt
     unit_amount: 32149
-    inactive_after: '2026-12-18T02:03:21.929Z'
   - id: price_1UjHM0Fh1LRw8QtvKPYtXynb
     unit_amount: 32199
   - id: price_1UnU2QFh1LRw8Qtv4J2iXvTY
@@ -290,7 +294,6 @@ RON:
     unit_amount: 15999
   - id: price_1UX8YxFh1LRw8Qtv5yVZkbvZ
     unit_amount: 16049
-    inactive_after: '2026-12-18T02:03:22.151Z'
 SEK:
   - id: price_1TbmEnFh1LRw8QtvZfKkpZNF
     unit_amount: 31299
@@ -332,8 +335,9 @@ SEK:
     unit_amount: 33549
   - id: price_1UhoNMFh1LRw8QtvG2nFIaGQ
     unit_amount: 33599
-  - id: price_1UjHM1Fh1LRw8QtvBKGOAxIQ
-    unit_amount: 33649
+  - id: price_1UlzhBFh1LRw8QtvcErOnjoO
+    unit_amount: 33749
+    inactive_after: '2026-12-20T15:44:02.241Z'
   - id: price_1UlasPFh1LRw8Qtvfzmns57x
     unit_amount: 33849
   - id: price_1UnU2QFh1LRw8QtvLYYoP1OA
@@ -355,11 +359,11 @@ DKK:
     unit_amount: 21849
   - id: price_1TvijVFh1LRw8QtvTRv6tOyK
     unit_amount: 21949
-  - id: price_1UVz4MFh1LRw8Qtv0O0pHFaz
-    unit_amount: 22349
+  - id: price_1UnU2PFh1LRw8QtvSIWs6EuA
+    unit_amount: 22299
+    inactive_after: '2026-12-20T15:44:01.275Z'
   - id: price_1UaDb1Fh1LRw8QtvBZPpuIns
     unit_amount: 22399
-    inactive_after: '2026-12-18T02:03:21.493Z'
   - id: price_1UX8YwFh1LRw8Qtv3o1RjIFU
     unit_amount: 22449
 EUR:
@@ -370,7 +374,8 @@ EUR:
 NZD:
   - id: price_1TbmEkFh1LRw8Qtvz77wUnZE
     unit_amount: 5749
-  - id: price_1UVz4LFh1LRw8Qtvnd2rCFVN
-    unit_amount: 5949
+  - id: price_1UcX7dFh1LRw8Qtvb3vrojF0
+    unit_amount: 5999
+    inactive_after: '2026-12-20T15:44:00.321Z'
   - id: price_1UdF0qFh1LRw8QtvgyXjNF0Q
     unit_amount: 6049
