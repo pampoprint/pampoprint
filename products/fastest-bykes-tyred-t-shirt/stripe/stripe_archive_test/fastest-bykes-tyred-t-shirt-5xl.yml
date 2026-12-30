@@ -1,7 +1,6 @@
 USD:
   - id: price_1TkMBpFh1LRw8Qtv2SIRDwtX
     unit_amount: 3549
-    inactive_after: '2026-12-19T21:48:24.951Z'
   - id: price_1TxU3fFh1LRw8Qtv50dBKTn4
     unit_amount: 3599
   - id: price_1TblgmFh1LRw8QtvZKAq1oso
@@ -36,10 +35,15 @@ AUD:
     unit_amount: 5199
   - id: price_1UaDKQFh1LRw8Qtv7Vf9aTox
     unit_amount: 5249
+  - id: price_1UhvejFh1LRw8Qtv1cdOth7s
+    unit_amount: 5349
+    inactive_after: '2026-12-31T13:01:13.533Z'
 CAD:
+  - id: price_1Uo90nFh1LRw8QtvqVglFsnM
+    unit_amount: 4999
+    inactive_after: '2026-12-31T13:01:13.839Z'
   - id: price_1TblgoFh1LRw8QtvWwO0M4HR
     unit_amount: 5049
-    inactive_after: '2026-12-19T21:48:25.339Z'
   - id: price_1TbjnJFh1LRw8Qtvxz5cC6LV
     unit_amount: 5099
   - id: price_1UaDKQFh1LRw8QtvbNmk8HyL
@@ -57,7 +61,6 @@ NZD:
     unit_amount: 6399
   - id: price_1UhvejFh1LRw8QtvvgKl7o9K
     unit_amount: 6499
-    inactive_after: '2026-12-19T21:48:25.739Z'
 PLN:
   - id: price_1TblgpFh1LRw8QtvylulIo8d
     unit_amount: 13249
@@ -80,11 +83,13 @@ PLN:
   - id: price_1UhvekFh1LRw8Qtv4lYra2vP
     unit_amount: 14449
 UAH:
+  - id: price_1Uo90oFh1LRw8QtvD3JVgVRv
+    unit_amount: 156249
+    inactive_after: '2026-12-31T13:01:14.090Z'
   - id: price_1UhvekFh1LRw8QtvgeafpasM
     unit_amount: 159049
   - id: price_1UiCdEFh1LRw8QtvxV2wQr0b
     unit_amount: 159299
-    inactive_after: '2026-12-19T21:48:26.106Z'
   - id: price_1TkMBqFh1LRw8Qtv8kNEfMO0
     unit_amount: 160349
   - id: price_1Tkq8VFh1LRw8Qtv41L6c4Yx
@@ -146,7 +151,9 @@ CZK:
     unit_amount: 78599
   - id: price_1UaDKRFh1LRw8QtvBVZb3luX
     unit_amount: 78749
-    inactive_after: '2026-12-19T21:48:26.465Z'
+  - id: price_1UhvekFh1LRw8QtvvWefPvoN
+    unit_amount: 78849
+    inactive_after: '2026-12-31T13:01:14.356Z'
   - id: price_1UXJPgFh1LRw8Qtve82Ej6Wf
     unit_amount: 78899
 DKK:
@@ -164,13 +171,13 @@ DKK:
     unit_amount: 23599
   - id: price_1Tvi3JFh1LRw8QtvhwpU6AfZ
     unit_amount: 23749
+  - id: price_1Uo90pFh1LRw8QtvYIyhDLqG
+    unit_amount: 24049
+    inactive_after: '2026-12-31T13:01:14.607Z'
   - id: price_1UVyohFh1LRw8QtvGJ0GTMt1
     unit_amount: 24099
   - id: price_1UajbrFh1LRw8QtvIfNyxrTM
     unit_amount: 24149
-    inactive_after: '2026-12-19T21:48:26.840Z'
-  - id: price_1UXJPhFh1LRw8Qtv231udc4u
-    unit_amount: 24199
 HUF:
   - id: price_1TjMBLFh1LRw8QtvW8lyxzso
     unit_amount: 1090749
@@ -200,6 +207,9 @@ HUF:
     unit_amount: 1172649
   - id: price_1UajbrFh1LRw8Qtvn3V0ZhHF
     unit_amount: 1173849
+  - id: price_1Uo90pFh1LRw8QtvXGahGqx0
+    unit_amount: 1177849
+    inactive_after: '2026-12-31T13:01:14.888Z'
   - id: price_1UbRClFh1LRw8QtvTPGh2RdK
     unit_amount: 1179549
   - id: price_1UbeIRFh1LRw8QtvmcZloODq
@@ -210,7 +220,6 @@ HUF:
     unit_amount: 1184299
   - id: price_1UiCdEFh1LRw8Qtv1pgKyxxJ
     unit_amount: 1192349
-    inactive_after: '2026-12-19T21:48:27.216Z'
   - id: price_1UhvekFh1LRw8QtvwHQ0RhLT
     unit_amount: 1195149
 NOK:
@@ -232,15 +241,15 @@ NOK:
     unit_amount: 34249
   - id: price_1ThSe9Fh1LRw8Qtvw1CR6wyR
     unit_amount: 34349
-  - id: price_1TjMBMFh1LRw8QtvuisfcPDh
-    unit_amount: 34399
   - id: price_1Tii2uFh1LRw8QtveL18ftGr
     unit_amount: 34449
   - id: price_1Tii2uFh1LRw8QtveL18ftGr
     unit_amount: 34449
   - id: price_1TxsSZFh1LRw8QtvOTlyxuUc
     unit_amount: 34549
-    inactive_after: '2026-12-19T21:48:27.575Z'
+  - id: price_1TkMBtFh1LRw8Qtv3sAib0wW
+    unit_amount: 34649
+    inactive_after: '2026-12-31T13:01:15.156Z'
   - id: price_1Tvi3LFh1LRw8QtvXHHIlEtA
     unit_amount: 35049
 RON:
@@ -256,6 +265,9 @@ RON:
     unit_amount: 16549
   - id: price_1Tvi3MFh1LRw8QtvIJS340ky
     unit_amount: 16649
+  - id: price_1UVyoiFh1LRw8QtvwCPKGGp1
+    unit_amount: 17249
+    inactive_after: '2026-12-31T13:01:15.417Z'
   - id: price_1UXJPhFh1LRw8QtvSZdQq4mI
     unit_amount: 17299
 SEK:
@@ -291,4 +303,6 @@ SEK:
     unit_amount: 35899
   - id: price_1UhvelFh1LRw8Qtvs9sWW4fz
     unit_amount: 36249
-    inactive_after: '2026-12-19T21:48:27.943Z'
+  - id: price_1Uo90qFh1LRw8QtvVcNhuHIe
+    unit_amount: 36449
+    inactive_after: '2026-12-31T13:01:15.687Z'
